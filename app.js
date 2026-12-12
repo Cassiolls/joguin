@@ -1,18 +1,17 @@
 let numeroSorteado = [];
-let numeroLimite = 10;
+let numeroLimite = 100;
 let numeroSecreto = numeroAleatorio();
 let tentativas = 1;
 
 function exibirTextoNaTela(campo, tag) {
     let title = document.querySelector(campo);
     title.innerHTML = (tag);
-    responsiveVoice.speak(campo, 'Brazilian Portuguese Female', {rate: 1.0});
     responsiveVoice.speak(tag, 'Brazilian Portuguese Female', {rate: 1.0});   
 }
 
 function exibirNaTela() {
     exibirTextoNaTela('h1', 'Jogo do número secreto');
-    exibirTextoNaTela('p', 'Digite um número de 1 a 10');
+    exibirTextoNaTela('p', `Digite um número de 1 a ${numeroLimite}`);
 }
 
 exibirNaTela();
